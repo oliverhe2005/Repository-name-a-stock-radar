@@ -40150,3 +40150,525 @@ Traceback (most recent call last):
            ~~~~~~~~~~~~~~~~~~~^^^^^^^^
 TypeError: 'NoneType' object is not subscriptable
 2026-12-13 10:19:59,285 | INFO | pipeline | 603986 ir: 45 items
+2026-12-14 10:09:14,392 | INFO | pipeline | 002371 news: 0 items
+2026-12-14 10:09:18,558 | INFO | pipeline | 002371 announcement: 0 items
+2026-12-14 10:09:20,225 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:21,864 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:24,647 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:24,647 | ERROR | pipeline | collector failed: 002371 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:09:29,141 | INFO | pipeline | 002371 ir: 42 items
+2026-12-14 10:09:31,685 | INFO | pipeline | 603268 news: 1 items
+2026-12-14 10:09:32,486 | INFO | pipeline | 603268 announcement: 0 items
+2026-12-14 10:09:33,606 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:35,109 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:37,867 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:37,867 | ERROR | pipeline | collector failed: 603268 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:09:46,902 | INFO | pipeline | 603268 ir: 18 items
+2026-12-14 10:09:48,441 | INFO | pipeline | 688188 news: 0 items
+2026-12-14 10:09:49,243 | INFO | pipeline | 688188 announcement: 0 items
+2026-12-14 10:09:50,383 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:52,599 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:55,309 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:09:55,309 | ERROR | pipeline | collector failed: 688188 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:09:58,590 | INFO | pipeline | 688188 ir: 25 items
+2026-12-14 10:10:02,106 | INFO | pipeline | 002156 news: 1 items
+2026-12-14 10:10:02,907 | INFO | pipeline | 002156 announcement: 0 items
+2026-12-14 10:10:04,060 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:05,561 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:08,270 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:08,271 | ERROR | pipeline | collector failed: 002156 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:10:11,481 | INFO | pipeline | 002156 ir: 45 items
+2026-12-14 10:10:14,055 | INFO | pipeline | 688017 news: 0 items
+2026-12-14 10:10:14,856 | INFO | pipeline | 688017 announcement: 0 items
+2026-12-14 10:10:15,960 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:17,456 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:20,496 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:20,497 | ERROR | pipeline | collector failed: 688017 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:10:25,366 | INFO | pipeline | 688017 ir: 24 items
+2026-12-14 10:10:26,875 | INFO | pipeline | 300620 news: 0 items
+2026-12-14 10:10:27,676 | INFO | pipeline | 300620 announcement: 0 items
+2026-12-14 10:10:28,815 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:30,326 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:33,095 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:33,095 | ERROR | pipeline | collector failed: 300620 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:10:40,589 | INFO | pipeline | 300620 ir: 42 items
+2026-12-14 10:10:42,992 | INFO | pipeline | 688825 news: 1 items
+2026-12-14 10:10:43,794 | INFO | pipeline | 688825 announcement: 0 items
+2026-12-14 10:10:44,899 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:46,448 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:49,215 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:10:49,215 | ERROR | pipeline | collector failed: 688825 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:10:55,561 | INFO | pipeline | 688825 ir: 4 items
+2026-12-14 10:10:57,077 | INFO | pipeline | 300373 news: 0 items
+2026-12-14 10:10:57,878 | INFO | pipeline | 300373 announcement: 0 items
+2026-12-14 10:10:59,002 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:01,004 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:03,748 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:03,748 | ERROR | pipeline | collector failed: 300373 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:11:07,005 | INFO | pipeline | 300373 ir: 45 items
+2026-12-14 10:11:08,525 | INFO | pipeline | 688020 news: 0 items
+2026-12-14 10:11:09,326 | INFO | pipeline | 688020 announcement: 0 items
+2026-12-14 10:11:10,550 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:12,287 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:14,986 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:14,987 | ERROR | pipeline | collector failed: 688020 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:11:18,257 | INFO | pipeline | 688020 ir: 39 items
+2026-12-14 10:11:19,766 | INFO | pipeline | 002463 news: 1 items
+2026-12-14 10:11:20,567 | INFO | pipeline | 002463 announcement: 0 items
+2026-12-14 10:11:22,101 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:23,667 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:26,411 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:26,411 | ERROR | pipeline | collector failed: 002463 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:11:31,439 | INFO | pipeline | 002463 ir: 45 items
+2026-12-14 10:11:32,968 | INFO | pipeline | 002851 news: 0 items
+2026-12-14 10:11:33,770 | INFO | pipeline | 002851 announcement: 0 items
+2026-12-14 10:11:34,925 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:36,432 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:39,628 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:39,629 | ERROR | pipeline | collector failed: 002851 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:11:43,751 | INFO | pipeline | 002851 ir: 45 items
+2026-12-14 10:11:45,262 | INFO | pipeline | 920045 news: 0 items
+2026-12-14 10:11:46,063 | INFO | pipeline | 920045 announcement: 0 items
+2026-12-14 10:11:47,164 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:48,724 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:51,465 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:51,465 | ERROR | pipeline | collector failed: 920045 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:11:54,705 | INFO | pipeline | 920045 ir: 5 items
+2026-12-14 10:11:56,267 | INFO | pipeline | 300394 news: 0 items
+2026-12-14 10:11:57,068 | INFO | pipeline | 300394 announcement: 0 items
+2026-12-14 10:11:58,169 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:11:59,673 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:02,424 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:02,424 | ERROR | pipeline | collector failed: 300394 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:12:05,663 | INFO | pipeline | 300394 ir: 45 items
+2026-12-14 10:12:07,183 | INFO | pipeline | 002384 news: 0 items
+2026-12-14 10:12:07,985 | INFO | pipeline | 002384 announcement: 0 items
+2026-12-14 10:12:09,141 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:10,683 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:13,454 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:13,454 | ERROR | pipeline | collector failed: 002384 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:12:16,720 | INFO | pipeline | 002384 ir: 45 items
+2026-12-14 10:12:18,242 | INFO | pipeline | 300502 news: 0 items
+2026-12-14 10:12:19,044 | INFO | pipeline | 300502 announcement: 0 items
+2026-12-14 10:12:20,188 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:22,027 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:24,740 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:24,740 | ERROR | pipeline | collector failed: 300502 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:12:28,035 | INFO | pipeline | 300502 ir: 45 items
+2026-12-14 10:12:29,612 | INFO | pipeline | 300750 news: 0 items
+2026-12-14 10:12:30,413 | INFO | pipeline | 300750 announcement: 0 items
+2026-12-14 10:12:31,564 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:33,125 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:35,886 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:35,886 | ERROR | pipeline | collector failed: 300750 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:12:39,181 | INFO | pipeline | 300750 ir: 45 items
+2026-12-14 10:12:41,753 | INFO | pipeline | 301488 news: 0 items
+2026-12-14 10:12:42,554 | INFO | pipeline | 301488 announcement: 0 items
+2026-12-14 10:12:43,679 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:45,224 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:48,682 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:48,682 | ERROR | pipeline | collector failed: 301488 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:12:52,213 | INFO | pipeline | 301488 ir: 44 items
+2026-12-14 10:12:53,719 | INFO | pipeline | 603986 news: 0 items
+2026-12-14 10:12:54,520 | INFO | pipeline | 603986 announcement: 0 items
+2026-12-14 10:12:55,665 | WARNING | utils | block-trade-market:20261213:20261214 failed (1/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:57,170 | WARNING | utils | block-trade-market:20261213:20261214 failed (2/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:59,914 | WARNING | utils | block-trade-market:20261213:20261214 failed (3/3): 'NoneType' object is not subscriptable
+2026-12-14 10:12:59,915 | ERROR | pipeline | collector failed: 603986 block_trade
+Traceback (most recent call last):
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 72, in run_once
+    items = fn()
+            ^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/pipeline.py", line 52, in <lambda>
+    lambda: collect_block_trades(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 208, in collect_block_trades
+    df = _block_trade_range(
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/collectors/akshare_collectors.py", line 193, in _block_trade_range
+    return safe_call(
+           ^^^^^^^^^^
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 86, in safe_call
+    raise last
+  File "/home/runner/work/Repository-name-a-stock-radar/Repository-name-a-stock-radar/utils.py", line 80, in safe_call
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/akshare/stock/flow/stock_dzjy_em.py", line 128, in stock_dzjy_mrmx
+    if not data_json["result"]["data"]:
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-12-14 10:13:03,411 | INFO | pipeline | 603986 ir: 45 items
